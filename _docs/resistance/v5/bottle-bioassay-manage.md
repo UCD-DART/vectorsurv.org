@@ -1,5 +1,5 @@
 ---
-title: Bottle Bioassay Management
+title: Manage Bottle Bioassays
 v5: true
 gateway-url: https://gateway.vectorsurv.org/v5/resistance/bottle-bioassay/manage
 ---

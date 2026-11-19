@@ -48,15 +48,16 @@ At least one source is required.
 
 ### Colony Sources
 
-- **Source Name**: Select an existing colony from your agency or enter a new colony name. Entering a new name will create a new colony record that can be used in future bottle bioassays. Additional colony details can be completed through the [Susceptible Colonies form]({{ site.baseurl }}/docs/resistance/v5/susceptible-colony).
+- **Colony Name**: Select an existing colony from your agency or enter a new colony name. Entering a new name will create a new colony record that can be used in future bottle bioassays. Additional colony details can be completed through the [Susceptible Colonies form]({{ site.baseurl }}/docs/resistance/v5/susceptible-colony).
 
 ## Calculation Details
 
-Use **Diagnostic Time** (required) to specify how the diagnostic time for the bioassay is determined.
+Use **Diagnostic Time** to specify how the diagnostic time for the bioassay is determined.
 
 - **CDC Diagnostic Time**: Enter the CDC recommended diagnostic time in minutes. If provided, the value must match one of the observation times in the bottles table.
 - **Linked Colony Test**: Select an eligible susceptible colony test to use its calculated diagnostic time. Available tests are based on the current species, test date, and ingredients and doses, which must be present before another test can be linked.
 - **Custom Diagnostic**: For colony tests, this option will calculate and save the first time value at which all replicates achieve 100% mortality. For field tests, this value may be provided to indicate that the diagnostic time has no linked source. If provided, the value must match one of the observation times in the bottles table.
+- **None**
 - **Control Mortality**: _Legacy data only._ When editing an older record that contains a manually entered control mortality percentage, that value can be viewed or updated. For new records, control mortality is calculated from the control bottles.
 
 ## Bottles and Mortality Data
@@ -94,7 +95,7 @@ The default bottle count and time-series preset controls are available when crea
 - **Replicate Bottles**: Bottles containing the tested ingredients. Click **+** to add a bottle or **X** to remove one.
 - **Control Bottles**: Bottles used as controls. Click **+** to add a control bottle. Then either:
   - **Create a new control bottle**: Select **Acetone** or **Synergist** and enter the control bottle's observations.
-  - **Select an existing control bottle**: Link a control bottle from another bioassay with a similar test date. Available controls are identified by test date, control type, total number tested, and species.
+  - **Select an existing control bottle**: Select **Previous control bottle** to link a control bottle from another bioassay with a similar test date. Available controls are identified by test date, control type, total number tested, and species.
 
   Click **X** to remove a control bottle.
 
