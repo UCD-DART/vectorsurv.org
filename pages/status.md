@@ -5,7 +5,7 @@ permalink: /status
 
 <!-- BEGIN Content -->
 
-There are currently no known incidents affecting VectortSurv systems. If you would like to report an incident, please email us at [help@vectorsurv.org](mailto:help@vectorsurv.org). 
+There are currently no known incidents affecting VectorSurv systems. If you would like to report an incident, please email us at [help@vectorsurv.org](mailto:help@vectorsurv.org). 
 
 <!-- END Content -->
 
@@ -20,9 +20,9 @@ square brackets as appropriate.
 
 4. The day after the incident is resolved, copy the "No Incidents" template and paste it into the content section, above
 
-----------------------------
-TEMPLATE Incident
-----------------------------
+---------------------------------------------------------
+TEMPLATE - Incident
+---------------------------------------------------------
 
 ## [Title]
 
@@ -32,16 +32,18 @@ Affected systems: [One or more of: Gateway, Maps, API]
 
 If you have any questions or concerns, or if you want us to notify you when service is restored, please email us at [help@vectorsurv.org](mailto:help@vectorsurv.org). 
 
-----------------------------
+---------------------------------------------------------
 TEMPLATE - No Incidents
-----------------------------
-There are currently no known incidents affecting VectortSurv systems. If you would like to report an incident, please email us at [help@vectorsurv.org](mailto:help@vectorsurv.org). 
+---------------------------------------------------------
+
+There are currently no known incidents affecting VectorSurv systems. If you would like to report an incident, please email us at [help@vectorsurv.org](mailto:help@vectorsurv.org). 
 
 -->
 
 <!-- 
+----------------------------------------------------------
 EXAMPLE Incident page after multiple updates
------------------------------
+----------------------------------------------------------
 
 ## VectorSurv Outage
 
