@@ -40,6 +40,8 @@ Use the **Selected Sites** and **Unselected Sites** tables to manage which sites
 - **Filtering**: Use the search box to filter sites by code, name, or other displayed values.
 - **Pagination**: Navigate between pages when more sites are available than can be displayed at once.
 - **Show Prior Revisions of Site Codes**: Displays deactivated site revisions that are normally hidden from the Unselected Sites table.
+- **Select All**: Adds all sites from the Unselected Sites table to the group.
+- **Unselect All**: Removes all selected sites from the group.
 
 Sites may be added or removed using the table action buttons or directly from the map.
 
@@ -61,7 +63,7 @@ The map provides another way to review and manage the sites in the group.
 - Clicking a site marker opens a popup showing site details.
 - Sites can be selected or unselected directly from the popup.
 - When many nearby sites exist, markers are grouped into clusters to improve map performance.
-- If multiple sites occupy the same location, clicking the cluster displays a table listing each site.
+- If multiple sites occupy the exact same coordinates, clicking the cluster displays a table listing each site.
 
 ### Polygon Selection
 
