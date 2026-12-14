@@ -4,7 +4,7 @@ v5: true
 gateway-url: https://gateway.vectorsurv.org/v5/site/group/group
 ---
 
-Create and manage reusable groups of sites. Site groups make it easier to select commonly used sets of sites when running calculators and other VectorSurv workflows.
+Create and edit reusable groups of sites. Site groups make it easier to select commonly used sets of sites when running calculators and other VectorSurv workflows.
 
 ## Group Details
 
@@ -63,7 +63,7 @@ The map provides another way to review and manage the sites in the group.
 - Clicking a site marker opens a popup showing site details.
 - Sites can be selected or unselected directly from the popup.
 - When many nearby sites exist, markers are grouped into clusters to improve map performance.
-- If multiple sites occupy the exact same coordinates, clicking the cluster displays a table listing each site.
+- If multiple sites occupy the same location, clicking the cluster displays a table listing each site.
 
 ### Polygon Selection
 
