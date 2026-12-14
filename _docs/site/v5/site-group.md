@@ -4,7 +4,7 @@ v5: true
 gateway-url: https://gateway.vectorsurv.org/v5/site/group/group
 ---
 
-Create and manage reusable groups of sites. Site groups make it easier to select commonly used sets of sites when running calculators and other VectorSurv workflows.
+Create and edit reusable groups of sites. Site groups make it easier to select commonly used sets of sites when running calculators and other VectorSurv workflows.
 
 ## Group Details
 
@@ -40,6 +40,8 @@ Use the **Selected Sites** and **Unselected Sites** tables to manage which sites
 - **Filtering**: Use the search box to filter sites by code, name, or other displayed values.
 - **Pagination**: Navigate between pages when more sites are available than can be displayed at once.
 - **Show Prior Revisions of Site Codes**: Displays deactivated site revisions that are normally hidden from the Unselected Sites table.
+- **Select All**: Adds all sites from the Unselected Sites table to the group.
+- **Unselect All**: Removes all selected sites from the group.
 
 Sites may be added or removed using the table action buttons or directly from the map.
 
